@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-reactos-maintenance
-description: Maintain SigmaOS-linux-reactos (system): SigmaOS component: SigmaOS-linux-reactos
+description: "Maintain SigmaOS-linux-reactos (system): SigmaOS component: SigmaOS-linux-reactos"
 ---
 
 # SigmaOS-linux-reactos Maintenance & Parity Skill
