@@ -1,47 +1,30 @@
 # SigmaOS-linux-reactos Component Wiki
 
-## Overview
-SigmaOS-linux-reactos provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS component: SigmaOS-linux-reactos
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-linux-reactos Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-linux-reactos Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-linux-reactos Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-linux-reactos APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-linux-reactos extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-linux-reactos follows a SigmaOS-linux-reactos pattern:
-- **SigmaOS-linux-reactos Core**: Provides SigmaOS-linux-reactos support, SigmaOS-linux-reactos management, and SigmaOS-linux-reactos tracking
-- **Management**: Supports SigmaOS-linux-reactos management, SigmaOS-linux-reactos configuration, and SigmaOS-linux-reactos lifecycle
-- **Tracking**: Supports SigmaOS-linux-reactos status, SigmaOS-linux-reactos tracking, and SigmaOS-linux-reactos lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-linux-reactos configurations or unsupported SigmaOS-linux-reactos types
+- See `COMPONENT.toml` for the machine-readable contract (`provides`, `depends_on`, maturity).
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-linux-reactos by given configuration
-- Register a SigmaOS-linux-reactos by given name
-- Get SigmaOS-linux-reactos status and SigmaOS-linux-reactos availability
-- Track SigmaOS-linux-reactos management and SigmaOS-linux-reactos tracking
-- Error types for SigmaOS-linux-reactos failure scenarios or unsupported SigmaOS-linux-reactos types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-linux-reactos configuration
-2. **Act**: Execute the code under test (SigmaOS-linux-reactos init, SigmaOS-linux-reactos management)
-3. **Assert**: Verify the expected SigmaOS-linux-reactos results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-linux-reactos initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-linux-reactos failure scenarios
-- Unit tests provided for SigmaOS-linux-reactos management and configuration
-- Integration tests for full SigmaOS-linux-reactos system with actual SigmaOS-linux-reactos integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-linux-reactos types
-- Expand SigmaOS-linux-reactos capabilities (SigmaOS-linux-reactos features, SigmaOS-linux-reactos configurations, SigmaOS-linux-reactos tracking)
-- Add lifecycle features (SigmaOS-linux-reactos tracking, SigmaOS-linux-reactos lifecycle, SigmaOS-linux-reactos propagation)
-- Create integration tests with actual SigmaOS-linux-reactos systems and SigmaOS-linux-reactos integration
-- Implement SigmaOS-linux-reactos persistence and SigmaOS-linux-reactos state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-linux-reactos-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
