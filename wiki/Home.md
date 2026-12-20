@@ -1,6 +1,6 @@
 # SigmaOS-linux-reactos
 
-SigmaOS component: SigmaOS-linux-reactos
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
