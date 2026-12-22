@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS component: SigmaOS-linux-reactos
+- **Description:** Linux distribution persona for SigmaOS
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-linux-reactos` · Version `0.1.0` · Kind `distro_reference` · Category `Linux`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
